@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "method": "The Method",
+    "languages": "Languages",
+    "lifestyle": "Lifestyle",
+    "events": "Events",
+    "community": "Community",
+    "enroll": "Enroll",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "contact": "Contact",
+    "workWithUs": "Work With Us"
+  },
+  "common": {
+    "cta": "Enroll now",
+    "learnMore": "Learn more",
+    "bookTrial": "Book a trial class"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Kuwait · Snam Tower · Floors 30 & 40",
+      "title": "Languages, lived.",
+      "subtitle": "ta!k is Kuwait's boldest language and cultural hub. Italian, Spanish, French, German, Turkish, English, Japanese, Korean — taught the way they're spoken."
+    }
+  },
+  "footer": {
+    "tagline": "Cultural Hub · Languages · People · Lifestyle",
+    "address": "Snam Tower, Floors 30 & 40 · Kuwait City",
+    "rights": "© 2026 ta!k. All rights reserved."
+  }
+}

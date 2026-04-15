@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* =========================================
+   ta!k Brand Design System
+   ========================================= */
+@theme {
+  /* Brand colors */
+  --color-brand-black: #000000;
+  --color-brand-white: #ffffff;
+  --color-brand-sage: #BFD1A0;
+  --color-brand-red: #B83D2D;
+  --color-brand-teal: #719F9F;
+  --color-brand-blush: #F4C5B9;
+  --color-brand-yellow: #F5E184;
+  --color-brand-mustard: #E8B960;
+  --color-brand-mint: #C8E6E0;
+
+  /* Fonts (Fraunces = substitute for Tan St. Canard; Inter = substitute for Helvetica Now Display) */
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --font-arabic: var(--font-noto-arabic), "IBM Plex Arabic", sans-serif;
+
+  /* Max content width */
+  --breakpoint-container: 1280px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-brand-white);
+  color: var(--color-brand-black);
+  font-family: var(--font-body);
+  font-feature-settings: "ss01", "cv01";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Arabic RTL — body font switches automatically */
+html[lang="ar"] body {
+  font-family: var(--font-arabic);
+}
+
+/* Heading defaults */
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+/* Speech bubble brand device */
+.speech-bubble {
+  background: var(--color-brand-sage);
+  border-radius: 20px;
+  padding: 24px 32px;
+  position: relative;
+  display: inline-block;
+}
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  left: 40px;
+  border: 10px solid transparent;
+  border-top-color: var(--color-brand-sage);
+  border-bottom: 0;
+}

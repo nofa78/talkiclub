@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(pnpm --version)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(wrangler --version)",
+      "Bash(supabase --version)",
+      "Bash(brew --version)",
+      "Bash(code --version)",
+      "Bash(docker --version)",
+      "Bash(git config:*)",
+      "Bash(gh auth:*)",
+      "Bash(/opt/homebrew/bin/brew --version)",
+      "Bash(npm uninstall:*)",
+      "Bash(rm -rf \"learn-[lang]-kuwait\")",
+      "Bash(mkdir -p learn-__TRACKED_VAR__-kuwait)"
+    ]
+  }
+}
