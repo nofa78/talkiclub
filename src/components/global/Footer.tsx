@@ -9,8 +9,13 @@ export function Footer() {
     <footer className="bg-brand-black text-brand-white mt-24">
       <div className="mx-auto max-w-[1280px] px-6 py-16 grid gap-10 md:grid-cols-4">
         <div className="md:col-span-2">
-          <div className="font-display text-4xl font-bold">ta!k</div>
-          <p className="mt-3 text-brand-white/70 max-w-sm">{t("tagline")}</p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/logo-for-black-bg.svg"
+            alt="ta!k"
+            className="h-16 w-16"
+          />
+          <p className="mt-4 text-brand-white/70 max-w-sm">{t("tagline")}</p>
           <p className="mt-6 text-sm text-brand-white/60">{t("address")}</p>
         </div>
 
