@@ -28,13 +28,13 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-brand-white/90 backdrop-blur border-b border-black/5">
-      <div className="mx-auto max-w-[1280px] px-6 h-16 flex items-center justify-between">
+      <div className="mx-auto max-w-[1280px] px-6 h-24 flex items-center justify-between">
         <Link href="/" className="flex items-center" aria-label="ta!k home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/logo-for-white-bg.svg"
             alt="ta!k"
-            className="h-10 w-10"
+            className="h-20 w-20"
           />
         </Link>
 
