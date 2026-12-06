@@ -1,13 +1,17 @@
+import { getTranslations } from "next-intl/server";
 import { PageStub } from "./PageStub";
 import { LANGUAGES, type LanguageSlug } from "@/lib/languages";
 
-export function LanguagePage({ slug }: { slug: LanguageSlug }) {
+export async function LanguagePage({ slug }: { slug: LanguageSlug }) {
   const data = LANGUAGES[slug];
+  const t = await getTranslations("langPage");
+  const langNames = await getTranslations("languages");
+  const localizedName = langNames(slug);
   return (
     <PageStub
-      eyebrow={`Learn ${data.name} in Kuwait`}
-      title={`${data.name} — ${data.native}, spoken and lived.`}
-      description={`Group classes, private lessons, and cultural immersion — all ${data.name} levels at Snam Tower.`}
+      eyebrow={t("eyebrow", { name: localizedName })}
+      title={t("title", { name: localizedName, native: data.native })}
+      description={t("description", { name: localizedName })}
       bg={data.bg}
     />
   );

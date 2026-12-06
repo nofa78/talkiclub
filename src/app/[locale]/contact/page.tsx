@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { PageStub } from "@/components/global/PageStub";
+import { StubFromKey } from "@/components/global/StubFromKey";
 
 export default async function Page({
   params,
@@ -8,12 +8,5 @@ export default async function Page({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return (
-    <PageStub
-      eyebrow="Contact"
-      title="Come say hi. We're on the 30th and 40th floor."
-      description="Snam Tower, Kuwait City. WhatsApp, email, or just walk in."
-      bg="bg-brand-sage"
-    />
-  );
+  return <StubFromKey pageKey="contact" bg="bg-brand-sage" />;
 }

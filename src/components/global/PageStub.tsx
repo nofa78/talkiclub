@@ -1,6 +1,7 @@
+import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 
-export function PageStub({
+export async function PageStub({
   eyebrow,
   title,
   description,
@@ -11,6 +12,7 @@ export function PageStub({
   description: string;
   bg?: string;
 }) {
+  const t = await getTranslations("common");
   return (
     <section className={bg}>
       <div className="mx-auto max-w-[1280px] px-6 py-24 md:py-32">
@@ -27,13 +29,13 @@ export function PageStub({
         </p>
         <div className="mt-10 flex flex-wrap gap-3 text-sm">
           <span className="inline-flex items-center rounded-full bg-brand-yellow px-4 py-2 font-medium">
-            Coming in Phase 1
+            {t("comingSoon")}
           </span>
           <Link
             href="/"
             className="inline-flex items-center rounded-full border-2 border-brand-black text-brand-black px-5 py-2 font-medium hover:bg-brand-black hover:text-brand-white transition-colors"
           >
-            ← Back to home
+            {t("backHome")}
           </Link>
         </div>
       </div>

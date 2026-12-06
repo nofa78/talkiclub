@@ -56,7 +56,7 @@ export function Header() {
             locale={otherLocale}
             className="text-sm font-medium text-brand-black/70 hover:text-brand-black"
           >
-            {otherLocale === "ar" ? "عربي" : "EN"}
+            {t("switchLang")}
           </Link>
           <Link
             href="/enroll"

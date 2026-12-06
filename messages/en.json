@@ -7,27 +7,124 @@
     "lifestyle": "Lifestyle",
     "events": "Events",
     "community": "Community",
-    "enroll": "Enroll",
+    "enroll": "Know more",
     "pricing": "Pricing",
     "blog": "Blog",
     "contact": "Contact",
-    "workWithUs": "Work With Us"
+    "workWithUs": "Work With Us",
+    "switchLang": "عربي"
   },
   "common": {
-    "cta": "Enroll now",
-    "learnMore": "Learn more",
-    "bookTrial": "Book a trial class"
+    "cta": "Know more",
+    "learnMore": "See the method",
+    "bookTrial": "Know more",
+    "viewProgram": "See the program →",
+    "allLanguages": "All eight languages →",
+    "comingSoon": "Coming soon",
+    "backHome": "← Back home"
   },
   "home": {
     "hero": {
-      "eyebrow": "Kuwait · Snam Tower · Floors 30 & 40",
-      "title": "Languages, lived.",
-      "subtitle": "ta!k is Kuwait's boldest language and cultural hub. Italian, Spanish, French, German, Turkish, English, Japanese, Korean — taught the way they're spoken."
+      "eyebrow": "Kuwait · Sanam Tower · Floor 30",
+      "title": "You want to learn? Talk!",
+      "subtitle": "A language training center in Kuwait City. Eight languages, every level — from zero to fluent. Taught by native speakers, on the 30th floor of Sanam Tower."
+    },
+    "languagesSection": {
+      "title": "Eight languages. Every level."
+    },
+    "methodSection": {
+      "bubble": "The ta!k method",
+      "title": "ta!k. play. culture.",
+      "description": "From your first class — whatever your level — you talk. You play your way through grammar. You step into the culture with native-speaker teachers who live it. That's how fluency happens.",
+      "cta": "See how it works",
+      "word1": "Speak",
+      "word2": "Play",
+      "word3": "Live",
+      "word4": "Belong"
+    },
+    "enrollSection": {
+      "title": "Want to know more?",
+      "description": "Leave us your name, phone, email, and the language you want to learn. We'll call you back with programs and pricing — and invite you to visit the center.",
+      "cta": "Know more"
     }
   },
+  "pages": {
+    "about": {
+      "eyebrow": "About ta!k",
+      "title": "A language training center, the way it should be.",
+      "description": "ta!k has been teaching Italian, Spanish, French, German, Turkish, English, Japanese, and Korean at Sanam Tower since 2021. Every level, from absolute beginner to advanced practice. Taught by native speakers, in a lounge-style center with a café — because learning a language shouldn't feel like a waiting room."
+    },
+    "method": {
+      "eyebrow": "The Method",
+      "title": "Three rules. From day one.",
+      "description": "You talk — from your very first class, whatever your starting level. You play — games, role-plays, real conversations beat grammar drills. You step into the culture — because a language without its culture is just a phrasebook. Zero to fluent, the same three rules."
+    },
+    "languages": {
+      "eyebrow": "Languages",
+      "title": "Eight languages. Every level.",
+      "description": "Italian, Spanish, French, German, Turkish, English, Japanese, Korean — taught from absolute beginner to advanced practice. Group classes, private lessons, and intensive bootcamps. Plus seasonal languages throughout the year."
+    },
+    "lifestyle": {
+      "eyebrow": "Lifestyle",
+      "title": "Cook. Craft. Travel. Feast.",
+      "description": "Alongside the language programs, we run cooking workshops, craft sessions, cultural nights, and immersion trips. Not instead of the classes — part of how we make a language stick."
+    },
+    "events": {
+      "eyebrow": "Events",
+      "title": "Come practice. Come celebrate.",
+      "description": "Weekly language exchanges, monthly cultural nights, seasonal feasts, and the occasional trip out of town. Extensions of the programs — and open to anyone learning with us."
+    },
+    "community": {
+      "eyebrow": "ta!kers",
+      "title": "Meet the ta!kers.",
+      "description": "Students, practitioners, travelers, families — every level, every age, every reason for learning. What we share is a floor number and a curiosity about other languages."
+    },
+    "enroll": {
+      "eyebrow": "Know more",
+      "title": "Leave us your details. We'll call you back.",
+      "description": "Name, phone, email, and the language you want to learn — absolute beginner or advanced, we have a program for it. We'll ring you with options, pricing, and an invitation to visit the center."
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Group, private, intensive.",
+      "description": "Classes across all eight languages and every level — beginner to advanced. Leave us your details and we'll send the schedules and prices that fit your level and your week."
+    },
+    "blog": {
+      "eyebrow": "Blog",
+      "title": "Stories from the 30th floor.",
+      "description": "Culture deep-dives, language learning tips from our teachers, student journeys, and notes on the eight languages we teach."
+    },
+    "contact": {
+      "eyebrow": "Visit us",
+      "title": "Come visit. The 30th floor is waiting.",
+      "description": "Sanam Tower, Kuwait City. Leave us your details and we'll book you in for a visit — we'll show you the center, walk you through our programs and levels, and yes, the coffee is on us."
+    },
+    "workWithUs": {
+      "eyebrow": "Careers",
+      "title": "Work with us.",
+      "description": "Native-speaker teachers, program coordinators, event curators, community managers. If teaching a language is your craft — and doing it well matters to you — send us a note."
+    }
+  },
+  "languages": {
+    "italian": "Italian",
+    "spanish": "Spanish",
+    "french": "French",
+    "german": "German",
+    "turkish": "Turkish",
+    "english": "English",
+    "japanese": "Japanese",
+    "korean": "Korean"
+  },
+  "langPage": {
+    "eyebrow": "Learn {name} in Kuwait",
+    "title": "{name}. {native}. Every level.",
+    "description": "From absolute beginner to advanced practice — group classes, private lessons, and intensive bootcamps in {name}, taught by native speakers. At Sanam Tower."
+  },
   "footer": {
-    "tagline": "Cultural Hub · Languages · People · Lifestyle",
-    "address": "Snam Tower, Floors 30 & 40 · Kuwait City",
-    "rights": "© 2026 ta!k. All rights reserved."
+    "tagline": "Language Training · People · Lifestyle",
+    "address": "Sanam Tower, Floor 30 · Kuwait City",
+    "rights": "© 2026 ta!k. All rights reserved.",
+    "explore": "Explore",
+    "getStarted": "Get started"
   }
 }

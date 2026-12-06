@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { PageStub } from "@/components/global/PageStub";
+import { StubFromKey } from "@/components/global/StubFromKey";
 
 export default async function Page({
   params,
@@ -8,12 +8,5 @@ export default async function Page({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  return (
-    <PageStub
-      eyebrow="Lifestyle"
-      title="Language is lived, not memorized."
-      description="Cultural nights, tastings, film screenings, language exchanges — the ta!k experience beyond the classroom."
-      bg="bg-brand-mustard"
-    />
-  );
+  return <StubFromKey pageKey="lifestyle" bg="bg-brand-mustard" />;
 }
