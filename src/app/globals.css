@@ -48,7 +48,7 @@ h1, h2, h3, h4, h5 {
   line-height: 1.05;
 }
 
-/* Speech bubble brand device */
+/* Speech bubble brand device (the small "The ta!k method" label) */
 .speech-bubble {
   background: var(--color-brand-sage);
   border-radius: 20px;
@@ -64,4 +64,34 @@ h1, h2, h3, h4, h5 {
   border: 10px solid transparent;
   border-top-color: var(--color-brand-sage);
   border-bottom: 0;
+}
+
+/* Talk bubble — big playful speech bubble tile used in the method grid.
+   Each instance sets its own color via inline --bubble-color + --tail-x. */
+.talk-bubble {
+  background: var(--bubble-color);
+  border-radius: 28px;
+  padding: 1.5rem 1rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 150px;
+}
+.talk-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -16px;
+  left: var(--tail-x, 30px);
+  width: 0;
+  height: 0;
+  border-left: 16px solid transparent;
+  border-right: 16px solid transparent;
+  border-top: 18px solid var(--bubble-color);
+}
+/* Alternate tail-on-right variant */
+.talk-bubble.tail-right::after {
+  left: auto;
+  right: var(--tail-x, 30px);
 }

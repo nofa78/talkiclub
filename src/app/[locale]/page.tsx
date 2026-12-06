@@ -118,13 +118,24 @@ export default async function HomePage({
               {t("methodSection.cta")}
             </Link>
           </div>
-          <div className="grid grid-cols-2 gap-4">
-            {[1, 2, 3, 4].map((n) => (
+          <div className="grid grid-cols-2 gap-6 md:gap-8">
+            {(
+              [
+                { n: 1, color: "#F4C5B9", tailSide: "left" as const, tailX: "28px" },  // Speak — blush, tail bottom-left
+                { n: 2, color: "#F5E184", tailSide: "right" as const, tailX: "36px" }, // Play — yellow, tail bottom-right
+                { n: 3, color: "#C8E6E0", tailSide: "left" as const, tailX: "40px" },  // Live — mint, tail bottom-left
+                { n: 4, color: "#E8B960", tailSide: "right" as const, tailX: "28px" }, // Belong — mustard, tail bottom-right
+              ]
+            ).map((b) => (
               <div
-                key={n}
-                className="aspect-square bg-brand-white rounded-2xl flex items-center justify-center font-display text-2xl font-semibold text-center px-4"
+                key={b.n}
+                className={`talk-bubble font-display text-2xl md:text-3xl font-semibold text-brand-black ${b.tailSide === "right" ? "tail-right" : ""}`}
+                style={{
+                  ["--bubble-color" as string]: b.color,
+                  ["--tail-x" as string]: b.tailX,
+                } as React.CSSProperties}
               >
-                {t(`methodSection.word${n}` as "methodSection.word1")}
+                {t(`methodSection.word${b.n}` as "methodSection.word1")}
               </div>
             ))}
           </div>
