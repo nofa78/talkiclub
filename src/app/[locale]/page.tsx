@@ -28,9 +28,6 @@ export default async function HomePage({
       {/* Hero */}
       <section className="bg-brand-black text-brand-white">
         <div className="mx-auto max-w-[1280px] px-6 py-24 md:py-32">
-          <span className="inline-block font-body text-xs tracking-widest uppercase text-brand-sage mb-6">
-            {t("hero.eyebrow")}
-          </span>
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.02] max-w-4xl">
             {t("hero.title")}
           </h1>
