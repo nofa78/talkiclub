@@ -9,8 +9,6 @@ type PageKey =
   | "events"
   | "community"
   | "enroll"
-  | "pricing"
-  | "blog"
   | "contact"
   | "workWithUs";
 

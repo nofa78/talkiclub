@@ -38,9 +38,7 @@ export function Footer() {
           </h4>
           <ul className="mt-4 space-y-2 text-sm">
             <li><Link href="/enroll" className="hover:text-brand-sage">{nav("enroll")}</Link></li>
-            <li><Link href="/pricing" className="hover:text-brand-sage">{nav("pricing")}</Link></li>
             <li><Link href="/events" className="hover:text-brand-sage">{nav("events")}</Link></li>
-            <li><Link href="/blog" className="hover:text-brand-sage">{nav("blog")}</Link></li>
             <li><Link href="/contact" className="hover:text-brand-sage">{nav("contact")}</Link></li>
             <li><Link href="/work-with-us" className="hover:text-brand-sage">{nav("workWithUs")}</Link></li>
           </ul>

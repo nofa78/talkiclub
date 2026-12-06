@@ -2,14 +2,12 @@
   "nav": {
     "home": "Home",
     "about": "About",
-    "method": "The Method",
+    "method": "Our Method",
     "languages": "Languages",
-    "lifestyle": "Lifestyle",
+    "lifestyle": "Media Room",
     "events": "Events",
     "community": "Community",
     "enroll": "Know more",
-    "pricing": "Pricing",
-    "blog": "Blog",
     "contact": "Contact",
     "workWithUs": "Work With Us",
     "switchLang": "عربي"
@@ -44,7 +42,7 @@
     },
     "enrollSection": {
       "title": "Want to know more?",
-      "description": "Leave us your name, phone, email, and the language you want to learn. We'll call you back with programs and pricing — and invite you to visit the center.",
+      "description": "Leave us your name, phone, email, and the language you want to learn. We'll call you back with programs — and invite you to visit the center.",
       "cta": "Know more"
     }
   },
@@ -55,7 +53,7 @@
       "description": "ta!k has been teaching Italian, Spanish, French, German, Turkish, English, Japanese, and Korean at Sanam Tower since 2021. Every level, from absolute beginner to advanced practice. Taught by native speakers, in a lounge-style center with a café — because learning a language shouldn't feel like a waiting room."
     },
     "method": {
-      "eyebrow": "The Method",
+      "eyebrow": "Our Method",
       "title": "Three rules. From day one.",
       "description": "You talk — from your very first class, whatever your starting level. You play — games, role-plays, real conversations beat grammar drills. You step into the culture — because a language without its culture is just a phrasebook. Zero to fluent, the same three rules."
     },
@@ -65,9 +63,9 @@
       "description": "Italian, Spanish, French, German, Turkish, English, Japanese, Korean — taught from absolute beginner to advanced practice. Group classes, private lessons, and intensive bootcamps. Plus seasonal languages throughout the year."
     },
     "lifestyle": {
-      "eyebrow": "Lifestyle",
-      "title": "Cook. Craft. Travel. Feast.",
-      "description": "Alongside the language programs, we run cooking workshops, craft sessions, cultural nights, and immersion trips. Not instead of the classes — part of how we make a language stick."
+      "eyebrow": "Media Room",
+      "title": "Press, coverage, and the ta!k newsroom.",
+      "description": "Press features, interviews, photos, and media enquiries from Kuwait and beyond. Journalists, editors, and media professionals — write to events@talkiclub.com for our press kit, interview requests, and briefings."
     },
     "events": {
       "eyebrow": "Events",
@@ -82,17 +80,7 @@
     "enroll": {
       "eyebrow": "Know more",
       "title": "Leave us your details. We'll call you back.",
-      "description": "Name, phone, email, and the language you want to learn — absolute beginner or advanced, we have a program for it. We'll ring you with options, pricing, and an invitation to visit the center."
-    },
-    "pricing": {
-      "eyebrow": "Pricing",
-      "title": "Group, private, intensive.",
-      "description": "Classes across all eight languages and every level — beginner to advanced. Leave us your details and we'll send the schedules and prices that fit your level and your week."
-    },
-    "blog": {
-      "eyebrow": "Blog",
-      "title": "Stories from the 30th floor.",
-      "description": "Culture deep-dives, language learning tips from our teachers, student journeys, and notes on the eight languages we teach."
+      "description": "Name, phone, email, and the language you want to learn — absolute beginner or advanced, we have a program for it. We'll ring you with options and an invitation to visit the center."
     },
     "contact": {
       "eyebrow": "Visit us",
@@ -121,7 +109,7 @@
     "description": "From absolute beginner to advanced practice — group classes, private lessons, and intensive bootcamps in {name}, taught by native speakers. At Sanam Tower."
   },
   "footer": {
-    "tagline": "Language Training · People · Lifestyle",
+    "tagline": "Language Training · People · Media",
     "address": "Sanam Tower, Floor 30 · Kuwait City",
     "rights": "© 2026 ta!k. All rights reserved.",
     "explore": "Explore",

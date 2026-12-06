@@ -12,8 +12,6 @@ const navItems = [
   { key: "lifestyle", href: "/lifestyle" },
   { key: "events", href: "/events" },
   { key: "community", href: "/community" },
-  { key: "pricing", href: "/pricing" },
-  { key: "blog", href: "/blog" },
   { key: "contact", href: "/contact" },
 ] as const;
 
