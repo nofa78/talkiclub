@@ -4,7 +4,7 @@
     "about": "About",
     "method": "Our Method",
     "languages": "Languages",
-    "lifestyle": "Media Room",
+    "lifestyle": "Photo Gallery",
     "events": "Events",
     "community": "Community",
     "enroll": "Know more",
@@ -63,9 +63,20 @@
       "description": "Italian, Spanish, French, German, Turkish, English, Japanese, Korean — taught from absolute beginner to advanced practice. Group classes, private lessons, and intensive bootcamps. Plus seasonal languages throughout the year."
     },
     "lifestyle": {
-      "eyebrow": "Media Room",
-      "title": "Press, coverage, and the ta!k newsroom.",
-      "description": "Press features, interviews, photos, and media enquiries from Kuwait and beyond. Journalists, editors, and media professionals — write to events@talkiclub.com for our press kit, interview requests, and briefings."
+      "eyebrow": "Photo Gallery",
+      "title": "See the 30th floor.",
+      "description": "Inside the lounge, the café, the classrooms. Students in conversation, workshops in motion, cultural nights, teachers mid-sentence. ta!k in pictures.",
+      "captions": {
+        "lounge": "The lounge",
+        "cafe": "The café",
+        "classroom": "A classroom",
+        "italianNight": "Italian night",
+        "japaneseClass": "Japanese, mid-class",
+        "conversation": "Mid-conversation",
+        "cookingWorkshop": "Cooking workshop",
+        "floorView": "View from Floor 30",
+        "workshop": "Weekend workshop"
+      }
     },
     "events": {
       "eyebrow": "Events",
@@ -109,7 +120,7 @@
     "description": "From absolute beginner to advanced practice — group classes, private lessons, and intensive bootcamps in {name}, taught by native speakers. At Sanam Tower."
   },
   "footer": {
-    "tagline": "Language Training · People · Media",
+    "tagline": "Language Training · People · Community",
     "address": "Sanam Tower, Floor 30 · Kuwait City",
     "rights": "© 2026 ta!k. All rights reserved.",
     "explore": "Explore",
