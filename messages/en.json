@@ -7,7 +7,7 @@
     "lifestyle": "Photo Gallery",
     "events": "Events",
     "community": "Community",
-    "enroll": "Know more",
+    "enroll": "Register Now",
     "contact": "Contact",
     "workWithUs": "Work With Us",
     "switchLang": "عربي"
@@ -43,7 +43,7 @@
     "enrollSection": {
       "title": "Ready to TA!K?",
       "description": "Fill out the registration form and tell us which language you'd like to learn. We'll get in touch with course details and help you sign up when you're ready.",
-      "cta": "Apply Now"
+      "cta": "Register Now"
     }
   },
   "pages": {
