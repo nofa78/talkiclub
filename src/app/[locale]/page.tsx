@@ -75,7 +75,15 @@ export default async function HomePage({
                 href={`/learn-${lang.slug}-kuwait`}
                 className="group rounded-2xl overflow-hidden border border-black/10 hover:shadow-lg hover:-translate-y-1 transition-all"
               >
-                <div className={`h-36 ${lang.color}`} />
+                <div className={`${lang.color} aspect-[900/570] overflow-hidden`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`/images/languages/${lang.slug}.svg`}
+                    alt=""
+                    aria-hidden="true"
+                    className="w-full h-full object-contain"
+                  />
+                </div>
                 <div className="p-5">
                   <h3 className="font-display text-2xl font-semibold">
                     {langNames(lang.slug)}
