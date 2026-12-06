@@ -114,6 +114,29 @@
     "japanese": "Japanese",
     "korean": "Korean"
   },
+  "enrollPage": {
+    "eyebrow": "Course Registration",
+    "title": "Ready to TA!K?",
+    "subtitle": "Tell us what you'd like to learn. We'll get in touch with course details and help you enroll when you're ready.",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "language": "Language",
+    "languagePlaceholder": "Select a language",
+    "level": "Current level",
+    "levelPlaceholder": "Select your level",
+    "levels": {
+      "zero": "Absolute beginner",
+      "basics": "Some basics",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced",
+      "fluent": "Fluent — just practicing"
+    },
+    "submit": "Register",
+    "submitting": "Sending…",
+    "thanksTitle": "Got it. We'll be in touch.",
+    "thanksBody": "We'll reach out shortly with course details and next steps."
+  },
   "langPage": {
     "eyebrow": "Learn {name} in Kuwait",
     "title": "{name}. {native}. Every level.",
