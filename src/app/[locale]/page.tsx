@@ -39,12 +39,6 @@ export default async function HomePage({
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
-              href="/enroll"
-              className="inline-flex items-center rounded-full bg-brand-white text-brand-black px-8 py-4 font-medium hover:bg-brand-sage transition-colors"
-            >
-              {common("bookTrial")}
-            </Link>
-            <Link
               href="/method"
               className="inline-flex items-center rounded-full border-2 border-brand-white/40 text-brand-white px-8 py-4 font-medium hover:bg-brand-white/10 transition-colors"
             >
