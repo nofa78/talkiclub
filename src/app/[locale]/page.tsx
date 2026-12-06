@@ -111,12 +111,6 @@ export default async function HomePage({
             <p className="mt-6 text-lg text-brand-black/80 leading-relaxed">
               {t("methodSection.description")}
             </p>
-            <Link
-              href="/method"
-              className="mt-8 inline-flex items-center rounded-full bg-brand-black text-brand-white px-6 py-3 font-medium hover:bg-brand-red transition-colors"
-            >
-              {t("methodSection.cta")}
-            </Link>
           </div>
           <div className="grid grid-cols-2 gap-6 md:gap-8">
             {(
